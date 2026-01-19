@@ -24,3 +24,5 @@ pip install -r requirements.txt
 This project is for research and educational purposes only.
 It does NOT execute real trades and is NOT financial advice.
 
+## Architecture
+Market Scan → Pending Fund → Cleaning Phase → Bottom Confirmation → Live Fund → Auto-Sell
