@@ -19,3 +19,8 @@ Real-time crypto fund watcher that:
 ## Install
 ```bash
 pip install -r requirements.txt
+
+## Disclaimer
+This project is for research and educational purposes only.
+It does NOT execute real trades and is NOT financial advice.
+
