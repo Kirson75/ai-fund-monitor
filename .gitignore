@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+live_fund.csv
+pending_fund.csv
+fund_history.jsonl
+php_logs/
+logs/
+.env
